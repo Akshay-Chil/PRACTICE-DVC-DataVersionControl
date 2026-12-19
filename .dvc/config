@@ -1,0 +1,4 @@
+[core]
+    remote = my_remote_folder
+['remote "my_remote_folder"']
+    url = ../S3
